@@ -1,0 +1,7 @@
+# Test-only overlay: mount the enforcement plugin at the headless root so a
+# one-shot agent exercises the real tool pipeline. Not part of the bundle.
+- insert:
+    - id: offline-mode-global
+      name: '@local/offline-mode'
+      config:
+        allowHosts: []

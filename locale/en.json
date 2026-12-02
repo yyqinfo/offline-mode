@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Offline mode",
+    "description": "Adds an Offline agent preset. Inside it, model calls are the only allowed network egress: web, MCP, browser, subagent and schedule tools are not mounted, and shell commands plus Node child processes are blocked by an egress guard. Other presets are unaffected."
+  }
+}
